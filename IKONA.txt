@@ -1,0 +1,58 @@
+IKONA PROGRAMU „LAMA” — opis dla generatora grafiki
+=====================================================
+
+CZYM JEST PROGRAM
+-----------------
+Lama to mały, szybki odtwarzacz muzyki na Windowsa 10/11, w duchu klasycznych
+odtwarzaczy z przełomu lat 90. i 2000. (lekki, niezawodny, „robi swoje”).
+Wygląd: ciemny grafit i jaskrawa, „terminalowa” zieleń. Zero bajerów, zero
+animacji — ma być czytelny i oczywisty jak przyciski na starym domowym
+zestawie hi-fi. Autorzy: Xan & Claude.
+
+CO MA BYĆ NA IKONIE
+-------------------
+- Prosta, płaska sylwetka głowy lamy (z profilu albo 3/4), z charakterystycznymi
+  długimi, sterczącymi uszami i długą szyją — rozpoznawalna nawet w 16×16 px.
+- Kolory: lama w zieleni #00E000 (ew. jaśniejsza zieleń #6CFF6C na detale),
+  tło: zaokrąglony kwadrat w ciemnym grafitowym kolorze #1C1D22 albo #26272E,
+  ewentualnie z cienką jaśniejszą obwódką #4A4B54.
+- Opcjonalnie, dyskretnie: motyw dźwięku (np. lama w słuchawkach albo 2–3
+  pionowe słupki „korektora” obok / pod lamą). Tylko jeśli nie zaciemni
+  sylwetki w małym rozmiarze.
+- Styl: płaski (flat), gruba, prosta forma, bez gradientów, bez fotorealizmu,
+  bez drobnych szczegółów, bez tekstu i liter na ikonie.
+- Ma być lekko zawadiacka / sympatyczna, ale nie dziecinna.
+
+CZEGO NIE ROBIĆ (ważne — znaki towarowe)
+----------------------------------------
+- NIE może przypominać logo Winampa: żadnej błyskawicy, żadnej „winampowej”
+  lamy, żadnego „W”, żadnych napisów „Winamp” ani „Llama”.
+- Bez logotypów innych firm, bez nut w stylu Apple Music/Spotify.
+
+ROZMIARY / PLIKI (Windows 10/11)
+--------------------------------
+- Główny plik: PNG 1024 × 1024 px, z PRZEZROCZYSTYM tłem (poza zaokrąglonym
+  kwadratem), w formacie RGBA.
+- Z tego przygotuję plik .ico z kompletem rozmiarów, których używa Windows:
+  16, 20, 24, 32, 40, 48, 64, 96, 128 i 256 px.
+- Bardzo pomocna (nieobowiązkowa) osobna, uproszczona wersja do małych
+  rozmiarów: PNG 64 × 64 px (albo 1024 z grubszymi kształtami), sama głowa
+  lamy, bez dodatków — bo w 16 i 24 px drobiazgi i tak zginą.
+- Sprawdzian: pomniejszona do 16 × 16 px ikona ma nadal wyglądać jak lama.
+
+GOTOWY PROMPT (po angielsku, do wklejenia)
+------------------------------------------
+A flat, minimalist app icon for a lightweight retro-style music player called
+"Lama". A bold, simple silhouette of a llama's head and long neck in side or
+three-quarter view, with tall upright ears, in bright terminal green (#00E000),
+with a few lighter green (#6CFF6C) accents. Background: a dark graphite rounded
+square (#1C1D22) with a thin slightly lighter border (#4A4B54). Optionally the
+llama wears small headphones, or two or three short vertical equalizer bars sit
+next to it — only if the silhouette stays clear. Flat design, no gradients, no
+text, no letters, no fine details, high contrast, must remain recognizable at
+16x16 pixels. Friendly and a little cheeky, not childish. Must NOT resemble the
+Winamp logo: no lightning bolt, no "W". 1024x1024 PNG, transparent background
+outside the rounded square.
+
+Uwaga: jeśli wynik ma za dużo drobiazgów, dopisać do promptu:
+"simpler, thicker shapes, fewer details, icon must read at 16 px".

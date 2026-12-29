@@ -1,0 +1,14 @@
+# Build environment for ffmpeg-next (see NOTES.md, "Środowisko").
+[env]
+# FFmpeg LGPL shared build (BtbN, n8.1), unpacked into third_party/ (not in git).
+FFMPEG_DIR = { value = "third_party/ffmpeg-n8.1-latest-win64-lgpl-shared-8.1", relative = true }
+# libclang for bindgen (LLVM installed with winget).
+LIBCLANG_PATH = "C:\\Program Files\\LLVM\\bin"
+
+# `cargo run` / `cargo test` start programs through this, so they find the
+# FFmpeg DLLs without copying them around.
+[target.x86_64-pc-windows-msvc]
+runner = "tools/with-ffmpeg.cmd"
+# Microsoft's C runtime inside lama.exe: VCRUNTIME140.dll is not a part of
+# Windows, so without this Lama would not start on a freshly installed one.
+rustflags = ["-C", "target-feature=+crt-static"]

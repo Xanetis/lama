@@ -1,0 +1,46 @@
+[package]
+name = "lama"
+version = "1.2.0-alpha"
+edition = "2024"
+rust-version = "1.95"
+description = "Lama: a lightweight music player for Windows, in the spirit of Winamp 2.x"
+authors = ["Xan & Claude"]
+license = "Apache-2.0"
+publish = false
+
+[dependencies]
+# Without default_fonts: the app embeds Arimo (SPEC section 10); characters
+# Arimo lacks (e.g. Japanese titles) come from system fonts on demand.
+eframe = { version = "0.38.1", default-features = false, features = [
+    "accesskit",
+    "clipboard",
+    "links",
+    "system_fonts",
+    "wgpu",
+] }
+souvlaki = "0.9.3"
+cpal = "0.18.2"
+ffmpeg-next = { version = "9.1.0", default-features = false, features = ["format", "codec", "software-resampling"] }
+rtrb = "0.4.1"
+lofty = "0.26.0"
+serde = { version = "1.0.230", features = ["derive"] }
+serde_json = "1.0.157"
+rustfft = "6.4.1"
+notify = { version = "9.0.1", default-features = false }
+
+[profile.release]
+lto = true
+codegen-units = 1
+# Function names and lines for the crash log, in lama.pdb (not shipped).
+debug = "line-tables-only"
+
+[target."cfg(windows)".dependencies]
+windows-sys = { version = "0.61.2", features = ["Win32_Foundation", "Win32_Graphics_Dwm", "Win32_Graphics_Gdi", "Win32_UI_WindowsAndMessaging", "Win32_System_Threading", "Win32_System_Com", "Win32_System_Com_StructuredStorage", "Win32_UI_Shell", "Win32_UI_Shell_Common", "Win32_UI_Controls", "Win32_UI_Controls_Dialogs", "Win32_Globalization", "Win32_UI_Input_KeyboardAndMouse", "Win32_Security", "Win32_Storage_FileSystem", "Win32_System_IO", "Win32_System_Ioctl", "Win32_System_WindowsProgramming", "Win32_System_LibraryLoader", "Win32_System_SystemInformation", "Win32_System_Ole", "Win32_System_DataExchange", "Win32_System_Memory"] }
+# Songs behind Suno links (src/audio/suno.rs): Suno's own player in a hidden
+# browser window. The same `windows` crate as cpal and wgpu bring along.
+webview2-com = "0.39.1"
+windows-core = "0.62.2"
+windows = { version = "0.62.2", features = ["Win32_Foundation", "Win32_Media_Audio", "Win32_Security", "Win32_System_Com", "Win32_System_Com_StructuredStorage", "Win32_System_LibraryLoader", "Win32_System_Threading", "Win32_System_Variant", "Win32_UI_WindowsAndMessaging"] }
+
+[build-dependencies]
+winresource = "0.1.34"

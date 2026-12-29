@@ -1,0 +1,42 @@
+Lama
+Made by Xan & Claude.
+Copyright 2026 Xanetis.
+Developed with substantial help from Claude (Anthropic).
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+Any redistribution, including modified versions, must retain this NOTICE file
+(Apache License 2.0, section 4(d)).
+
+Third-party components
+----------------------
+The license texts are in the licenses/ folder.
+
+- FFmpeg libraries, Copyright the FFmpeg developers, GNU Lesser General
+  Public License version 3 or later. Used as separate, unmodified DLL files,
+  which may be replaced with another build. Where the build and its source
+  code come from: licenses/FFmpeg/README.txt. The licenses of the libraries
+  built into them: licenses/FFmpeg/libraries.txt.
+
+- Rust packages, listed in licenses/components.txt; their license texts are
+  in licenses/THIRD-PARTY.txt.
+
+- Microsoft WebView2 loader, Copyright Microsoft Corporation, BSD-style
+  license (in licenses/THIRD-PARTY.txt, under webview2-com-sys). Built into
+  the program; WebView2 itself is a part of Windows and is not included.
+
+- Rust standard library, Copyright The Rust Project Contributors, MIT or
+  Apache License 2.0 (licenses/Rust-library.html).
+
+- Arimo font, Copyright The Arimo Project Authors, SIL Open Font License 1.1
+  (licenses/Arimo-OFL.txt). Embedded in the program.
+
+Trademarks
+----------
+Anthropic and Claude are trademarks of Anthropic, PBC.
+Microsoft and Windows are trademarks of Microsoft Corporation.
+Suno is a trademark of its respective owner. Lama is not affiliated with or
+endorsed by Suno; it plays links through the player Suno publishes for
+embedding, and keeps no copy of the sound.
+Winamp is a trademark of its respective owner. Lama is not affiliated with,
+endorsed by, or derived from Winamp; it only follows the spirit of its
+classic user interface.
